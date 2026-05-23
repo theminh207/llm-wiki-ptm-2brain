@@ -1,1 +1,220 @@
-{}
+{
+  "description": "Reverse link index. Maps article -> list of articles linking TO it.",
+  "last_updated": "1779075451.85928",
+  "total_articles": 35,
+  "total_links": 130,
+  "backlinks": {
+    "cio-ung-dung-ai.md": [
+      "fpt-ai-workspace",
+      "claude-ai",
+      "nguyen-quoc-tuan",
+      "nguyen-quang-minh",
+      "nguyen-duc-hanh",
+      "khung-danh-gia-5d-du-an-ai",
+      "cong-thuc-phan-bo-nguon-luc-ai",
+      "he-thong-ai-workspace",
+      "chuan-hoa-van-hanh-ban-le",
+      "hieu-ung-cong-don-ai",
+      "ba-tru-cot-ai-doanh-nghiep"
+    ],
+    "dien-dan-lanh-dao-doanh-nghiep-tre-viet-nam-2026-vybs.md": [
+      "nguyen-xuan-phu",
+      "doan-viet-dung",
+      "mai-huu-tin",
+      "le-phung-thang",
+      "loi-the-canh-tranh-nong-nghiep-viet-nam",
+      "chien-luoc-go-global-nghach",
+      "chuyen-hoa-nhan-thuc-lanh-dao",
+      "gia-thanh-tieu-chuan-vs-ke-toan",
+      "chuan-hoa-van-hanh-ban-le",
+      "nghe-dao-tao-ky-nguyen-ai",
+      "khung-phat-trien-sot-tot-mai"
+    ],
+    "chuan-hoa-van-hanh-ban-le": [
+      "oracle",
+      "claude-ai",
+      "nguyen-xuan-phu",
+      "nguyen-quoc-tuan",
+      "le-phung-thang",
+      "he-thong-erp",
+      "chien-luoc-go-global-nghach",
+      "chuyen-hoa-nhan-thuc-lanh-dao"
+    ],
+    "chien-luoc-go-global-nghach": [
+      "amazon",
+      "nguyen-xuan-phu",
+      "mai-huu-tin",
+      "gia-thanh-tieu-chuan-vs-ke-toan",
+      "tap-doan-sunhouse",
+      "khung-phat-trien-sot-tot-mai"
+    ],
+    "nguyen-xuan-phu": [
+      "amazon",
+      "chien-luoc-go-global-nghach",
+      "hanoi-ba",
+      "gia-thanh-tieu-chuan-vs-ke-toan",
+      "tap-doan-sunhouse",
+      "chuan-hoa-van-hanh-ban-le"
+    ],
+    "he-thong-erp": [
+      "oracle",
+      "le-phung-thang",
+      "pham-the-minh",
+      "cong-thuc-phan-bo-nguon-luc-ai",
+      "chuan-hoa-van-hanh-ban-le",
+      "khung-phat-trien-sot-tot-mai"
+    ],
+    "he-thong-ai-workspace": [
+      "fpt-ai-workspace",
+      "nguyen-quang-minh",
+      "he-thong-erp",
+      "kien-truc-da-sub-agent-opc",
+      "hieu-ung-cong-don-ai",
+      "ba-tru-cot-ai-doanh-nghiep"
+    ],
+    "nguyen-quang-minh": [
+      "fpt-ai-workspace",
+      "khung-danh-gia-5d-du-an-ai",
+      "cong-thuc-phan-bo-nguon-luc-ai",
+      "he-thong-ai-workspace",
+      "hieu-ung-cong-don-ai"
+    ],
+    "le-phung-thang": [
+      "oracle",
+      "he-thong-erp",
+      "hanoi-ba",
+      "chuan-hoa-van-hanh-ban-le"
+    ],
+    "tap-doan-sunhouse": [
+      "nguyen-xuan-phu",
+      "chien-luoc-go-global-nghach",
+      "gia-thanh-tieu-chuan-vs-ke-toan",
+      "chuan-hoa-van-hanh-ban-le"
+    ],
+    "cong-thuc-phan-bo-nguon-luc-ai": [
+      "nguyen-quang-minh",
+      "he-thong-erp",
+      "khung-danh-gia-5d-du-an-ai",
+      "chuan-hoa-van-hanh-ban-le"
+    ],
+    "mai-huu-tin": [
+      "loi-the-canh-tranh-nong-nghiep-viet-nam",
+      "chuyen-hoa-nhan-thuc-lanh-dao",
+      "vovinam",
+      "nghe-dao-tao-ky-nguyen-ai"
+    ],
+    "doan-viet-dung": [
+      "amazon",
+      "hanoi-ba",
+      "khung-phat-trien-sot-tot-mai"
+    ],
+    "hanoi-ba": [
+      "nguyen-xuan-phu",
+      "doan-viet-dung",
+      "le-phung-thang"
+    ],
+    "amazon": [
+      "nguyen-xuan-phu",
+      "doan-viet-dung",
+      "chien-luoc-go-global-nghach"
+    ],
+    "gia-thanh-tieu-chuan-vs-ke-toan": [
+      "nguyen-xuan-phu",
+      "chien-luoc-go-global-nghach",
+      "tap-doan-sunhouse"
+    ],
+    "khung-danh-gia-5d-du-an-ai": [
+      "nguyen-quang-minh",
+      "cong-thuc-phan-bo-nguon-luc-ai",
+      "chuan-hoa-van-hanh-ban-le"
+    ],
+    "ba-tru-cot-ai-doanh-nghiep": [
+      "nguyen-duc-hanh",
+      "kien-truc-da-sub-agent-opc",
+      "he-thong-ai-workspace"
+    ],
+    "chuyen-hoa-nhan-thuc-lanh-dao": [
+      "mai-huu-tin",
+      "vovinam",
+      "nghe-dao-tao-ky-nguyen-ai"
+    ],
+    "bai-kiem-tra-5-nam-ptm.md": [
+      "pham-the-minh",
+      "he-thong-gia-tri-ptm",
+      "brandformance-marketing"
+    ],
+    "pham-the-minh": [
+      "he-thong-erp",
+      "he-thong-gia-tri-ptm",
+      "brandformance-marketing"
+    ],
+    "nguyen-quoc-tuan": [
+      "claude-ai",
+      "chuan-hoa-van-hanh-ban-le"
+    ],
+    "khung-phat-trien-sot-tot-mai": [
+      "doan-viet-dung",
+      "he-thong-erp"
+    ],
+    "claude-ai": [
+      "nguyen-quoc-tuan",
+      "chuan-hoa-van-hanh-ban-le"
+    ],
+    "hieu-ung-cong-don-ai": [
+      "nguyen-quang-minh",
+      "nguyen-duc-hanh"
+    ],
+    "vovinam": [
+      "mai-huu-tin",
+      "chuyen-hoa-nhan-thuc-lanh-dao"
+    ],
+    "oracle": [
+      "le-phung-thang",
+      "chuan-hoa-van-hanh-ban-le"
+    ],
+    "research-vybs-2026-2026-05-23.md": [
+      "loi-the-canh-tranh-nong-nghiep-viet-nam",
+      "gia-thanh-tieu-chuan-vs-ke-toan"
+    ],
+    "nguyen-duc-hanh": [
+      "cong-thuc-phan-bo-nguon-luc-ai",
+      "ba-tru-cot-ai-doanh-nghiep"
+    ],
+    "index": [
+      "overview"
+    ],
+    "bài-viết-1": [
+      "overview"
+    ],
+    "bài-viết-2": [
+      "overview"
+    ],
+    "bài-viết-3": [
+      "overview"
+    ],
+    "wikilink": [
+      "_purpose"
+    ],
+    "loi-the-canh-tranh-nong-nghiep-viet-nam": [
+      "mai-huu-tin"
+    ],
+    "nghe-dao-tao-ky-nguyen-ai": [
+      "mai-huu-tin"
+    ],
+    "he-thong-gia-tri-ptm": [
+      "pham-the-minh"
+    ],
+    "brandformance-marketing": [
+      "pham-the-minh"
+    ],
+    "conversation-2026-05-23-opc-multi-agent-architecture.md": [
+      "kien-truc-da-sub-agent-opc"
+    ],
+    "fpt-ai-workspace": [
+      "he-thong-ai-workspace"
+    ],
+    "tuong-lai-nganh-dao-tao-ky-nguyen-ai.md": [
+      "nghe-dao-tao-ky-nguyen-ai"
+    ]
+  }
+}

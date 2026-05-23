@@ -1,7 +1,6 @@
 import os
 import re
 import argparse
-import yaml
 from pathlib import Path
 import brain_db
 
@@ -11,13 +10,28 @@ WIKI_DIR = WORKSPACE / "wiki"
 DB_FILE = SESSIONS_DIR / "brain.db"
 
 def parse_yaml_frontmatter(content):
-    """Trích xuất và parse khối YAML frontmatter."""
+    """Trích xuất và parse khối YAML frontmatter bằng regex để tránh dependency PyYAML."""
     match = re.match(r'^---\s*\n(.*?)\n---\s*\n', content, re.DOTALL)
+    meta = {}
     if match:
-        try:
-            return yaml.safe_load(match.group(1)) or {}, content[match.end():]
-        except yaml.YAMLError:
-            pass
+        body = content[match.end():]
+        lines = match.group(1).strip().split('\n')
+        for line in lines:
+            if ':' in line:
+                parts = line.split(':', 1)
+                key = parts[0].strip()
+                val = parts[1].strip()
+                
+                if (val.startswith('"') and val.endswith('"')) or (val.startswith("'") and val.endswith("'")):
+                    val = val[1:-1]
+                
+                # Check for array formats: [a, b]
+                if val.startswith('[') and val.endswith(']'):
+                    items = [i.strip().strip('"').strip("'") for i in val[1:-1].split(',')]
+                    meta[key] = [i for i in items if i]
+                else:
+                    meta[key] = val
+        return meta, body
     return {}, content
 
 def parse_session_summary(filepath: Path, content: str):

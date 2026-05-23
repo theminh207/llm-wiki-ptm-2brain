@@ -1,4 +1,67 @@
 {
-  "last_updated": null,
-  "sources": {}
+  "last_updated": "2026-05-23T15:28:00+07:00",
+  "sources": {
+    "raw/papers/bai-kiem-tra-5-nam-ptm.md": {
+      "sha256": "810bfec62c59952452873270b3fd0c3912e39a0c74c32077b572608113508231",
+      "date_compiled": "2026-05-20T11:52:00+07:00",
+      "articles_generated": [
+        "wiki/people/pham-the-minh.md",
+        "wiki/concepts/he-thong-gia-tri-ptm.md",
+        "wiki/concepts/brandformance-marketing.md"
+      ]
+    },
+    "raw/videos/cio-ung-dung-ai.md": {
+      "sha256": "fd5527d13b716ad7c4ab3017aba39bf52f3c77d34a9da6ed923c45f65b5a4b8a",
+      "date_compiled": "2026-05-19T15:02:00+07:00",
+      "articles_generated": [
+        "wiki/people/nguyen-quoc-tuan.md",
+        "wiki/people/nguyen-duc-hanh.md",
+        "wiki/people/nguyen-quang-minh.md",
+        "wiki/concepts/hieu-ung-cong-don-ai.md",
+        "wiki/concepts/ba-tru-cot-ai-doanh-nghiep.md",
+        "wiki/concepts/khung-danh-gia-5d-du-an-ai.md",
+        "wiki/concepts/cong-thuc-phan-bo-nguon-luc-ai.md",
+        "wiki/concepts/he-thong-ai-workspace.md",
+        "wiki/concepts/chuan-hoa-van-hanh-ban-le.md",
+        "wiki/tools/fpt-ai-workspace.md",
+        "wiki/tools/claude-ai.md"
+      ]
+    },
+    "raw/videos/dien-dan-lanh-dao-doanh-nghiep-tre-viet-nam-2026-vybs.md": {
+      "sha256": "aa018df5c326a066a00b4899c2507b357391a77c5862c8816d1d0af7682709ab",
+      "date_compiled": "2026-05-23T12:57:00+07:00",
+      "articles_generated": [
+        "wiki/people/mai-huu-tin.md",
+        "wiki/people/nguyen-xuan-phu.md",
+        "wiki/people/le-phung-thang.md",
+        "wiki/people/doan-viet-dung.md",
+        "wiki/concepts/chuyen-hoa-nhan-thuc-lanh-dao.md",
+        "wiki/concepts/chien-luoc-go-global-nghach.md",
+        "wiki/concepts/khung-phat-trien-sot-tot-mai.md",
+        "wiki/concepts/chuan-hoa-van-hanh-ban-le.md"
+      ]
+    },
+    "raw/misc/conversation-2026-05-23-opc-multi-agent-architecture.md": {
+      "sha256": "b2d83ca79e9a3ee2d3ef32b8912444e46093d7feda9ae16e17f83dd5c6563fa5",
+      "date_compiled": "2026-05-23T14:14:00+07:00",
+      "articles_generated": [
+        "wiki/concepts/kien-truc-da-sub-agent-opc.md"
+      ]
+    },
+    "raw/videos/mai-huu-tin-the-gioi-giay.md": {
+      "sha256": "44c0f2be77a0ffba507e033f5b071456acb16461d897b8e65ea4fd03077289ad",
+      "date_compiled": "2026-05-23T14:46:00+07:00",
+      "articles_generated": [
+        "wiki/concepts/loi-the-canh-tranh-nong-nghiep-viet-nam.md",
+        "wiki/concepts/gia-thanh-tieu-chuan-vs-ke-toan.md"
+      ]
+    },
+    "raw/articles/tuong-lai-nganh-dao-tao-ky-nguyen-ai.md": {
+      "sha256": "f524d4340fb0a584e8ac1d36e7b93f79d6d508249d03d452db498ad039244d14",
+      "date_compiled": "2026-05-23T15:28:00+07:00",
+      "articles_generated": [
+        "wiki/concepts/nghe-dao-tao-ky-nguyen-ai.md"
+      ]
+    }
+  }
 }

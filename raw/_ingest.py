@@ -410,7 +410,9 @@ PARSERS = {
 }
 
 
-def write_entry(entry: dict, source_type: str, dry_run: bool = False) -> Path | None:
+from typing import Optional
+
+def write_entry(entry: dict, source_type: str, dry_run: bool = False) -> Optional[Path]:
     """Write a single entry to raw/ as .md file."""
     dest_dir = SOURCE_TYPE_MAP.get(source_type, RAW_DIR / "misc")
     dest_dir.mkdir(parents=True, exist_ok=True)
