@@ -18,7 +18,7 @@ Workflow này cho phép người dùng hỏi bất kỳ câu hỏi nào về ki�
 ### 1. Phân tích câu hỏi
 
 Xác định:
-- **Chủ đề chính** — concept, tool, person, hay comparison?
+- **Chủ đề chính** — concept, tool, person, comparison, pattern, philosophy, hay organization?
 - **Mức độ chi tiết** — tóm tắt nhanh hay phân tích sâu?
 - **Phạm vi** — chỉ wiki, hay bao gồm cả raw/?
 

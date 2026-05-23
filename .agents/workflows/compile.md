@@ -48,10 +48,15 @@ Cho mỗi tài liệu (đã classify):
 
 1. **Đọc toàn bộ nội dung**
 2. **Xác định các thực thể:**
+   - **[Trụ cột lõi]**
    - **Concepts** (khái niệm) → `wiki/concepts/`
    - **Tools** (công cụ, sản phẩm) → `wiki/tools/`
    - **People** (nhân vật đáng chú ý) → `wiki/people/`
    - **Comparisons** (so sánh A vs B) → `wiki/comparisons/`
+   - **[Nhóm mở rộng]**
+   - Nếu thực thể là triết lý sống/làm việc → `wiki/philosophies/`
+   - Nếu thực thể là quy luật/mô thức lặp lại → `wiki/patterns/`
+   - Nếu thực thể là tổ chức/hội đoàn → `wiki/organizations/`
 
 3. **Cho mỗi thực thể — áp dụng Concrete Noun Test:**
    - "X là một ___" — chỉ tạo bài cho thực thể cụ thể, có đủ chất liệu
@@ -141,7 +146,7 @@ Kiểm tra toàn bộ bài wiki hiện có. Nếu bài mới đề cập đến 
 
 // turbo
 Thêm entry cho mỗi bài wiki mới vào `wiki/_index.md`:
-- Đúng section (Concepts / Tools / People / Comparisons)
+- Đúng section (Concepts / Tools / People / Comparisons). Nếu thuộc thư mục mở rộng, tạo Section mới ở cuối file.
 - Cập nhật tổng số bài
 - Cập nhật ngày cập nhật
 - Thêm source mới vào bảng Raw Sources

@@ -59,6 +59,8 @@ Tổng hợp thành bảng:
 |--------|------|----------|-------------|-----------------|
 | ByteRover | paper | 2 | llm-knowledge-bases, rag | concepts/ |
 | Cursor | tool | 2 | lex-fridman, vibe-coding | tools/ |
+| Hào quang rực rỡ | pattern | 2 | tran-thanh, showbiz | patterns/ |
+| Tự do tài chính | philosophy | 3 | FIRE, dau-tu-dai-han | philosophies/ |
 ```
 
 **Tiêu chí chọn:**

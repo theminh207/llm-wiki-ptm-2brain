@@ -69,10 +69,15 @@ Second-brain/
 ├── wiki/                ← Compiled knowledge. AI-maintained.
 │   ├── index.md         ← Master index (MUST stay updated)
 │   ├── glossary.md      ← Key terms and definitions
+│   │   [--- 4 Trụ Cột Lõi ---]
 │   ├── concepts/        ← Concept articles (the core)
 │   ├── tools/           ← Tool/product evaluations
 │   ├── people/          ← Notable people profiles
-│   └── comparisons/     ← A vs B analysis articles
+│   ├── comparisons/     ← A vs B analysis articles
+│   │   [--- Thư Mục Mở Rộng (Emerge from data) ---]
+│   ├── patterns/        ← Mô thức hành vi, vòng lặp tâm lý
+│   ├── philosophies/    ← Triết lý cá nhân, phương pháp luận
+│   └── organizations/   ← Các tổ chức, hiệp hội, hội nhóm
 │
 ├── outputs/             ← Query results, generated content
 │   ├── reports/         ← Deep-dive research reports
@@ -134,7 +139,7 @@ summary: "One-line summary for index.md"
 
 The file `wiki/index.md` is the **master catalog**. Rules:
 1. MUST list every article in `wiki/` with one-line summary
-2. Group by subdirectory (concepts, tools, people, comparisons)
+2. Group by subdirectory: Giữ nguyên thứ tự 4 trụ cột lõi (Concepts, Tools, People, Comparisons) lên đầu, sau đó mới đến các thư mục mở rộng (Patterns, Philosophies...)
 3. Update `index.md` EVERY time a wiki article is added/removed
 4. Include article count and last-updated timestamp
 
@@ -198,6 +203,12 @@ Mỗi loại bài wiki có cấu trúc riêng. Dùng đúng template theo entity
 - `## Bảng So Sánh` — bảng tiêu chí rõ ràng
 - `## Phân Tích` — đánh giá từng chiều
 - `## Kết Luận`
+
+**Pattern/Philosophy** (`wiki/patterns/` hoặc `wiki/philosophies/`):
+- `## Định Nghĩa / Tuyên Ngôn` — 1 đoạn văn mô tả cốt lõi
+- `## Cơ Chế Hoạt Động / Vòng Lặp` — phân tích logic, nguyên nhân & kết quả
+- `## Liên Hệ / Phản Tỉnh Cá Nhân` — Góc nhìn thực tế của user (Bài học/Thất bại)
+- `## Nguồn Tham Khảo`
 
 **Report/Summary** (`outputs/`):
 - `## Context` — bối cảnh yêu cầu
